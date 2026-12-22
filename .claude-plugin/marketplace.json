@@ -1,0 +1,13 @@
+{
+  "name": "pure-black-nbd",
+  "owner": {
+    "name": "dopsonline"
+  },
+  "plugins": [
+    {
+      "name": "pure-black-nbd",
+      "source": "./"
+    }
+  ],
+  "description": "Pure black dark-mode theme for the Claude desktop app"
+}

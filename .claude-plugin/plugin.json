@@ -1,0 +1,7 @@
+{
+  "name": "pure-black-nbd",
+  "version": "0.1.0",
+  "description": "Pure black dark-mode theme for the Claude desktop app, with no animation",
+  "author": { "name": "dopsonline" },
+  "license": "MIT"
+}
